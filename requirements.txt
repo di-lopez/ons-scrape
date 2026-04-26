@@ -1,0 +1,4 @@
+dateparser==1.4.0
+loguru==0.7.3
+Scrapy==2.15.1
+scrapy-colorlog==0.1.1
